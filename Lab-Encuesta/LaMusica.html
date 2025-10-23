@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>🎶 Encuesta Musical </title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <h1>🎧 Tu Ritmo, Tu Voz</h1>
+  <form action="https://formsubmit.co/jhony@email.com" method="POST" id="form-musica">
+
+    <div class="card"><label>Nombre</label><input type="text" name="Nombre" required></div>
+    <div class="card"><label>Edad</label>
+      <select name="Edad" required>
+        <option value="">Selecciona</option>
+        <option value="menor18">Menor de 18</option>
+        <option value="18-25">18 - 25</option>
+        <option value="26-35">26 - 35</option>
+        <option value="36-50">36 - 50</option>
+        <option value="mayor50">Mayor de 50</option>
+      </select>
+    </div>
+    <div class="card"><label>Géneros favoritos</label>
+      <input type="checkbox" name="Géneros[]" value="Rock"> Rock
+      <input type="checkbox" name="Géneros[]" value="Pop"> Pop
+      <input type="checkbox" name="Géneros[]" value="Jazz"> Jazz
+      <input type="checkbox" name="Géneros[]" value="Reggaetón"> Reggaetón
+      <input type="text" name="Otro género" placeholder="Otro género...">
+    </div>
+    <div class="card"><label>Frecuencia musical</label>
+      <input type="radio" name="Frecuencia" value="Diario" required> Diario
+      <input type="radio" name="Frecuencia" value="Semanal"> Semanal
+      <input type="radio" name="Frecuencia" value="Ocasional"> Ocasional
+    </div>
+    <div class="card"><label>Artista favorito</label><input type="text" name="Artista favorito"></div>
+    <div class="card"><label>¿Has ido a conciertos?</label>
+      <select name="Conciertos">
+        <option value="">Selecciona</option>
+        <option value="Sí">Sí</option>
+        <option value="No">No</option>
+      </select>
+    </div>
+    <div class="card"><label>Plataformas musicales</label>
+      <input type="checkbox" name="Plataformas[]" value="Spotify"> Spotify
+      <input type="checkbox" name="Plataformas[]" value="YouTube"> YouTube
+      <input type="checkbox" name="Plataformas[]" value="Apple Music"> Apple Music
+    </div>
+    <div class="card"><label>¿Tocas algún instrumento?</label>
+      <input type="radio" name="Instrumento" value="Sí"> Sí
+      <input type="radio" name="Instrumento" value="No"> No
+    </div>
+    <div class="card"><label>¿Qué emoción te genera la música?</label><input type="text" name="Emoción"></div>
+    <div class="card"><label>Género que no te gusta</label><input type="text" name="Género odiado"></div>
+    <div class="card"><label>Canción que te representa</label><input type="text" name="Canción representativa"></div>
+    <div class="card"><label>¿Con quién compartes tu música?</label><input type="text" name="Compañía musical"></div>
+
+    <input type="hidden" name="_next" value="https://tuweb.com/gracias.html">
+    <input type="hidden" name="_captcha" value="false">
+
+    <button type="submit">Enviar encuesta</button>
+  </form>
+  <script src="js/script.js"></script>
+</body>
+</html>
